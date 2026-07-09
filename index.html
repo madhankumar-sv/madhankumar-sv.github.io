@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Madhankumar S V — Software Engineer · AI &amp; RL Researcher</title>
+  <meta name="description" content="Portfolio of Madhankumar S V — Software Engineer specialising in Python, Backend Engineering, Automation and AI / Reinforcement Learning research." />
+  <meta name="author" content="Madhankumar S V" />
+  <meta property="og:title" content="Madhankumar S V — Software Engineer · AI & RL Researcher" />
+  <meta property="og:description" content="Python · Backend · Automation · AI & Reinforcement Learning. Two worlds, one portfolio — explore Crimson &amp; Cosmos modes." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <script>try{var t=localStorage.getItem('mk-theme');if(t)document.documentElement.dataset.theme=t;var f=localStorage.getItem('mk-fx');document.documentElement.dataset.fx=(f==='on')?'on':'off'}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=2" />
+</head>
+<body>
+
+  <!-- ══════════ Preloader ══════════ -->
+  <div id="preloader" aria-hidden="true">
+    <div class="pre-logo">MK<span>.</span></div>
+    <div class="pre-bar"><i></i></div>
+  </div>
+
+  <!-- ══════════ Ambient layers ══════════ -->
+  <div class="scroll-progress" aria-hidden="true"><i></i></div>
+  <canvas id="fx-canvas" aria-hidden="true"></canvas>
+  <div class="bg-decor" aria-hidden="true">
+    <div class="gridpaper"></div>
+    <div class="grain"></div>
+  </div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- ══════════ Navigation ══════════ -->
+  <header class="nav" id="nav">
+    <a class="logo" href="#home" aria-label="Home">MK<span>.</span></a>
+    <nav class="nav-links" id="nav-links" aria-label="Primary">
+      <a href="#home" class="active">Home</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#research">Research</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button id="theme-toggle" aria-label="Switch theme" title="Switch universe">
+        <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button>
+    </div>
+  </header>
+
+  <main id="content">
+
+    <!-- ══════════ Hero ══════════ -->
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="hero-eyebrow reveal"><span class="blink">●</span> <span id="hero-status">Open to opportunities</span></p>
+          <h1 class="hero-name reveal">MADHAN<wbr>KUMAR&nbsp;<span class="accent">S&nbsp;V</span></h1>
+          <p class="hero-role reveal">I engineer <span class="typed-wrap"><span id="typed"></span><span class="caret">|</span></span></p>
+          <p class="hero-summary reveal">
+            Software Engineer with hands-on experience across <strong>Python</strong>, <strong>Node.js</strong> and
+            full-stack development, plus research expertise in <strong>Reinforcement Learning</strong> and
+            <strong>Transformer-based AI</strong>. I build scalable, data-driven systems with PyTorch, Flask,
+            AWS and REST APIs — from enterprise telemetry pipelines to AI trading agents.
+          </p>
+          <div class="hero-cta reveal">
+            <a class="btn btn-primary magnetic" href="mailto:madhankumarsv000@gmail.com"><span>Get in touch</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-ghost magnetic" href="assets/Madhankumar_SV_Resume.pdf" download><span>Download résumé</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 21h16"/></svg>
+            </a>
+          </div>
+          <ul class="hero-stats reveal">
+            <li><b><span class="count" data-count="3">0</span>+</b><small>Years of engineering</small></li>
+            <li><b><span class="count" data-count="3">0</span></b><small>Research works</small></li>
+            <li><b><span class="count" data-count="20">0</span>+</b><small>Technologies</small></li>
+            <li><b><span class="count" data-count="2">0</span></b><small>Countries worked in</small></li>
+          </ul>
+          <p class="hero-loc reveal">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            Taoyuan, Taiwan · Coimbatore, India
+          </p>
+        </div>
+
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="hero-profile">
+            <div class="profile-rings">
+              <i></i><i></i><i></i>
+            </div>
+            <div class="profile-image">
+              <img src="assets/profile.png" alt="Madhankumar S V (Dark)" class="img-dark" onerror="this.style.display='none'; this.parentElement.classList.add('no-image');" />
+              <img src="assets/profile-light.png" alt="Madhankumar S V (Light)" class="img-light" onerror="this.style.display='none'; this.parentElement.classList.add('no-image');" />
+            </div>
+            <div class="mk-badge">
+              <div class="mk-text">MK</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#experience" aria-label="Scroll to experience"><span></span></a>
+    </section>
+
+    <!-- ══════════ Ribbon marquee ══════════ -->
+    <div class="ribbon" aria-hidden="true">
+      <div class="ribbon-track">
+        <span>PYTHON ✦ BACKEND ✦ AUTOMATION ✦ AI &amp; ML ✦ REINFORCEMENT LEARNING ✦ FLASK ✦ NODE.JS ✦ PYTORCH ✦ AWS ✦ TRANSFORMERS ✦&nbsp;</span>
+        <span>PYTHON ✦ BACKEND ✦ AUTOMATION ✦ AI &amp; ML ✦ REINFORCEMENT LEARNING ✦ FLASK ✦ NODE.JS ✦ PYTORCH ✦ AWS ✦ TRANSFORMERS ✦&nbsp;</span>
+      </div>
+    </div>
+
+    <!-- ══════════ Experience ══════════ -->
+    <section class="section" id="experience">
+      <h2 class="sec-title reveal"><span class="sec-num">01</span>Experience</h2>
+      <div class="timeline">
+
+        <article class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-card tilt">
+            <header>
+              <h3>Integrate System Co., Ltd</h3>
+              <span class="tl-when">Jul 2025 — Jan 2026 · Part-time</span>
+            </header>
+            <p class="tl-role">Software Engineer · Taoyuan, Taiwan</p>
+            <ul>
+              <li>Built PyQt desktop applications for real-time system monitoring and control dashboards.</li>
+              <li>Developed Flask REST APIs integrating frontend tools with enterprise infrastructure systems.</li>
+              <li>Implemented Redfish-based server management — inventory, power, thermal and hardware telemetry.</li>
+              <li>Designed telemetry pipelines and optimised SQL data workflows for scalable performance.</li>
+            </ul>
+            <div class="tags"><span>Python</span><span>PyQt</span><span>Flask</span><span>Redfish</span><span>SQL</span></div>
+          </div>
+        </article>
+
+        <article class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-card tilt">
+            <header>
+              <h3>Episode Technology</h3>
+              <span class="tl-when">Nov 2023 — Aug 2024</span>
+            </header>
+            <p class="tl-role">Backend Developer · Coimbatore, India</p>
+            <ul>
+              <li>Built and maintained backend services for the <em>Pingle</em> app using Node.js and CodeIgniter.</li>
+              <li>Developed RESTful APIs for booking orchestration, payments and asynchronous notifications.</li>
+              <li>Managed AWS deployment, scaling and monitoring.</li>
+              <li>Implemented a WhatsApp bot for automated user communication and transactional alerts.</li>
+            </ul>
+            <div class="tags"><span>Node.js</span><span>CodeIgniter</span><span>AWS</span><span>REST</span><span>WhatsApp&nbsp;API</span></div>
+          </div>
+        </article>
+
+        <article class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-card tilt">
+            <header>
+              <h3>Indtechsoft Solutions</h3>
+              <span class="tl-when">Mar 2023 — Oct 2023</span>
+            </header>
+            <p class="tl-role">Full-Stack Developer · Coimbatore, India</p>
+            <ul>
+              <li>Developed ERP &amp; CRM applications using PHP (CodeIgniter / custom MVC) with modular architecture.</li>
+              <li>Built REST APIs for business workflow automation.</li>
+              <li>Designed and tuned MySQL relational schemas, indexing strategies and query performance.</li>
+              <li>Integrated server-side logic with dynamic frontend interfaces for enterprise applications.</li>
+            </ul>
+            <div class="tags"><span>PHP</span><span>MVC</span><span>MySQL</span><span>REST</span></div>
+          </div>
+        </article>
+
+        <article class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-card tilt">
+            <header>
+              <h3>Nearstall India</h3>
+              <span class="tl-when">Dec 2019 — Jan 2021 · Internship</span>
+            </header>
+            <p class="tl-role">Web Development Intern</p>
+            <ul>
+              <li>Hands-on experience across the full software development lifecycle — development, testing and deployment.</li>
+            </ul>
+            <div class="tags"><span>Web</span><span>SDLC</span></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ══════════ Projects ══════════ -->
+    <section class="section" id="projects">
+      <h2 class="sec-title reveal"><span class="sec-num">02</span>Projects</h2>
+      <div class="cards-grid">
+
+        <article class="card project-card tilt reveal">
+          <div class="card-top">
+            <span class="card-glyph">📍</span>
+            <span class="card-role">Lead Backend Developer</span>
+          </div>
+          <h3>Pingle — Hyperlocal Business Engine</h3>
+          <p>A multi-tenant booking platform where users discover and schedule services — salons, labs,
+             clinics — by real-time proximity. Designed the core availability engine for service providers
+             with automated confirmation notifications, and optimised the backend for fast, reliable operation.</p>
+          <div class="tags"><span>Node.js</span><span>PHP · CodeIgniter</span><span>Multi-tenant</span><span>Geo-proximity</span></div>
+        </article>
+
+        <article class="card project-card tilt reveal">
+          <div class="card-top">
+            <span class="card-glyph">🦻</span>
+            <span class="card-role">Full-Stack Developer</span>
+          </div>
+          <h3>Global Hearing Aid — Billing &amp; Inventory</h3>
+          <p>A specialised billing and inventory module for a multi-location hearing-aid manufacturer.
+             Automated stock allocation, maintenance tracking and dynamic invoice generation to
+             streamline clinical operations end-to-end.</p>
+          <div class="tags"><span>PHP · CodeIgniter</span><span>Front-end</span><span>Invoicing</span><span>Inventory</span></div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ══════════ Research ══════════ -->
+    <section class="section" id="research">
+      <h2 class="sec-title reveal"><span class="sec-num">03</span>Research</h2>
+      <div class="research-list">
+
+        <article class="paper tilt reveal">
+          <span class="paper-index">R·01</span>
+          <div>
+            <h3>Regime-Aware Reinforcement Learning for Financial Trading using Self-Supervised Transformers</h3>
+            <p>A regime-aware deep-RL trading system combining self-supervised Transformers with risk-aware PPO —
+               improving returns, Sharpe ratio and drawdown control on long-term financial data.</p>
+            <div class="tags"><span>DRL</span><span>Transformers</span><span>PPO</span><span>FinRL</span></div>
+          </div>
+        </article>
+
+        <article class="paper tilt reveal">
+          <span class="paper-index">R·02</span>
+          <div>
+            <h3>Adaptive DeepFlow: Dynamic Layer Supervision for Flow-Based Generative Models</h3>
+            <p>A dynamic layer-supervision framework for flow-based generative models, enhancing convergence,
+               stability and generation quality through adaptive intermediate-layer weighting.</p>
+            <div class="tags"><span>Generative Models</span><span>Normalizing Flows</span><span>Deep Learning</span></div>
+          </div>
+        </article>
+
+        <article class="paper tilt reveal">
+          <span class="paper-index">R·03</span>
+          <div>
+            <h3>Trust-Aware Deadline-Constrained Task Migration using Blockchain-Verified Transformer-A3C in Edge Computing</h3>
+            <p>A blockchain-verified Transformer-A3C framework for trust-aware task migration in edge computing —
+               improving deadline satisfaction, latency and resource utilisation.</p>
+            <div class="tags"><span>Edge Computing</span><span>Blockchain</span><span>A3C</span><span>Transformers</span></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ══════════ Skills ══════════ -->
+    <section class="section" id="skills">
+      <h2 class="sec-title reveal"><span class="sec-num">04</span>Arsenal</h2>
+      <div class="skills-grid">
+
+        <div class="skill-group reveal">
+          <h3><i>⌘</i> Languages</h3>
+          <div class="chips"><span>Python</span><span>PHP</span><span>JavaScript</span><span>TypeScript</span><span>R</span><span>C#</span><span>SQL</span></div>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3><i>⚙</i> Frameworks &amp; Libraries</h3>
+          <div class="chips"><span>Flask</span><span>Django</span><span>Node.js</span><span>Express.js</span><span>React.js</span><span>Angular</span><span>PyQt</span><span>Flutter</span><span>CodeIgniter</span></div>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3><i>🧠</i> AI · ML &amp; Data Science</h3>
+          <div class="chips"><span>PyTorch</span><span>TensorFlow</span><span>Transformers</span><span>Gymnasium</span><span>FinRL</span><span>LSTM</span><span>YOLO</span><span>scikit-learn</span><span>NumPy</span><span>Pandas</span><span>Matplotlib</span><span>Deep RL</span></div>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3><i>🗄</i> Databases</h3>
+          <div class="chips"><span>MySQL</span><span>PostgreSQL</span><span>SQLite</span><span>Firebase</span></div>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3><i>☁</i> Cloud &amp; DevOps</h3>
+          <div class="chips"><span>AWS</span><span>Docker</span><span>Git</span><span>Linux</span><span>REST APIs</span><span>CI/CD</span></div>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3><i>🛠</i> Tools &amp; Platforms</h3>
+          <div class="chips"><span>Jupyter</span><span>RStudio</span><span>VS Code</span><span>PyCharm</span><span>Unity</span></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════ Education ══════════ -->
+    <section class="section" id="education">
+      <h2 class="sec-title reveal"><span class="sec-num">05</span>Education</h2>
+      <div class="cards-grid edu-grid">
+
+        <article class="card edu-card tilt reveal">
+          <span class="edu-when">2024 — 2026</span>
+          <h3>MS · Computer Science &amp; Engineering</h3>
+          <p class="edu-school">Yuan Ze University · Taiwan</p>
+          <p>Data Science, Deep Learning, Interactive Game Development with Unity, Bio-statistics, Machine Learning, GenAI.</p>
+        </article>
+
+        <article class="card edu-card tilt reveal">
+          <span class="edu-when">2019 — 2022</span>
+          <h3>B.Sc. · Computer Science</h3>
+          <p class="edu-school">Periyar University · India</p>
+          <p>Software Engineering, Computer Networks, Mobile Computing, RDBMS, C, C++, C#, Java, PHP.</p>
+        </article>
+
+      </div>
+
+      <div class="meta-row">
+        <div class="meta-block reveal">
+          <h3>Certifications</h3>
+          <div class="chips"><span>🐍 Python</span><span>🌐 Networking · CCNA</span><span>🛡 Ethical Hacking</span></div>
+        </div>
+        <div class="meta-block reveal">
+          <h3>Languages</h3>
+          <div class="chips"><span>English — Professional</span><span>Tamil — Native</span><span>Chinese — Learning</span></div>
+        </div>
+        <div class="meta-block reveal">
+          <h3>Interests</h3>
+          <div class="chips"><span>Deep RL</span><span>AI &amp; ML Engineering</span><span>Robotics</span><span>Automation</span><span>Data Science</span><span>R&amp;D</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ Contact ══════════ -->
+    <section class="section contact" id="contact">
+      <h2 class="sec-title reveal"><span class="sec-num">06</span>Contact</h2>
+      <p class="contact-lead reveal">Have an idea that needs solid engineering<span class="accent">?</span><br />Let's build it together.</p>
+      <a class="contact-mail magnetic reveal" href="mailto:madhankumarsv000@gmail.com">madhankumarsv000@gmail.com</a>
+      <div class="contact-cards reveal">
+        <a class="c-card" href="tel:+886989807331">
+          <b>Taiwan</b><span>+886 989 807 331</span>
+        </a>
+        <a class="c-card" href="tel:+917092774606">
+          <b>India</b><span>+91 70927 74606</span>
+        </a>
+        <a class="c-card" href="https://github.com/000mk" target="_blank" rel="noopener">
+          <b>GitHub</b><span>github.com/000mk</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══════════ Footer + hidden power ══════════ -->
+  <footer class="footer">
+    <div class="power-core reveal">
+      <button id="power-btn" class="magnetic" aria-live="polite">
+        <span class="power-ring"></span>
+        <span class="power-label" id="power-label">☄ Make a wish</span>
+      </button>
+      <p class="power-hint" id="power-hint">Every universe hides a power. Press it.</p>
+    </div>
+    <p class="footer-quote"><span id="quote-typed"></span><span class="caret">|</span></p>
+    <div class="footer-base">
+      <span>© 2026 Madhankumar S V</span>
+      <span id="footer-sig">Crafted between two universes ☾ ☀</span>
+    </div>
+  </footer>
+
+  <!-- ══════════ Chatbot ══════════ -->
+  <div id="chatbot" role="dialog" aria-label="Portfolio assistant" aria-hidden="true">
+    <header class="chat-head">
+      <div class="chat-ava">🤖</div>
+      <div class="chat-id"><b>MK·Bot</b><span>knows this portfolio · no servers</span></div>
+      <button id="chat-close" aria-label="Close chat">✕</button>
+    </header>
+    <div class="chat-msgs" id="chat-msgs"></div>
+    <div class="chat-chips" id="chat-chips"></div>
+    <form class="chat-form" id="chat-form">
+      <input id="chat-input" type="text" placeholder="Ask about a skill, project…" autocomplete="off" maxlength="160" />
+      <button type="submit" aria-label="Send message">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+      </button>
+    </form>
+  </div>
+  <button id="chat-launcher" aria-label="Chat with MK·Bot" aria-expanded="false">
+    <span class="chat-ico">💬</span>
+    <span class="chat-dot" aria-hidden="true"></span>
+  </button>
+
+  <button id="to-top" aria-label="Back to top"><span>🚀</span></button>
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <button id="fx-toggle" aria-label="Toggle effects" aria-pressed="true" title="Powers on / off">
+    <svg class="icon-bolt" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+    <svg class="icon-bolt-off" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="12.41 6.75 13 2 10.57 4.92"/><polyline points="18.57 12.91 21 10 15.66 10"/><polyline points="8 8 3 14 12 14 11 22 16 16"/><line x1="1" y1="1" x2="23" y2="23"/></svg>
+  </button>
+
+  <script src="js/script.js?v=2"></script>
+</body>
+</html>
